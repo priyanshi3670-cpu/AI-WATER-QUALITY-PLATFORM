@@ -1,0 +1,100 @@
+.register-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #E6F4FF, #CDEAFE);
+  font-family: var(--font-body);
+  padding: 2rem 0; /* Add padding for taller card */
+}
+
+.register-card {
+  background-color: #fff;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.register-logo {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.register-title {
+  font-family: var(--font-headings);
+  font-size: 2rem;
+  color: var(--deep-navy);
+  margin-bottom: 0.5rem;
+}
+
+.register-subtitle {
+  color: var(--secondary-text);
+  margin-bottom: 2.5rem;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Using the same input styles from LoginPage */
+.input-group {
+  position: relative;
+}
+
+.input-group .input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--secondary-text);
+}
+
+.register-input {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 2.5rem; /* Left padding for icon */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  transition: border-color 0.3s ease;
+}
+
+.register-input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.2);
+}
+
+.register-button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--font-headings);
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--white-text);
+  background: linear-gradient(90deg, var(--primary-blue), var(--accent-cyan));
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.3);
+}
+
+.register-links {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.register-links a {
+  color: var(--primary-blue);
+  font-weight: bold;
+}

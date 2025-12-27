@@ -1,0 +1,164 @@
+/* LearnMorePage.css */
+
+.learn-more-page {
+  background-color: #F8FAFC;
+  font-family: var(--font-body);
+  color: var(--primary-text);
+}
+
+/* --- Hero Section --- */
+.learn-hero-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-end));
+}
+
+.learn-hero-title {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-family: var(--font-headings);
+  color: var(--primary-blue);
+  margin-bottom: 1rem;
+}
+
+.learn-hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  color: var(--secondary-text);
+  max-width: 700px;
+  margin: 0 auto 1rem auto;
+}
+
+/* --- Step-by-Step Flow Section --- */
+.steps-section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.step-card {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.step-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: var(--bg-gradient-start);
+  color: var(--primary-blue);
+}
+
+/* Highlighting Step 3 */
+.step-card.ai-step {
+    border: 2px solid var(--accent-aqua);
+}
+
+.step-details h3 {
+  font-family: var(--font-headings);
+  font-size: 1.5rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.step-details p {
+  margin: 0;
+  color: var(--secondary-text);
+}
+
+.wqi-indicators {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+.indicator {
+    padding: 0.2rem 0.6rem;
+    border-radius: 99px;
+    font-weight: 600;
+    color: white;
+}
+
+/* --- Diagram Section --- */
+.diagram-section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+.diagram-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.flow-diagram {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.flow-item, .flow-arrow {
+    font-weight: 600;
+}
+.flow-item {
+    background-color: #fff;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+.flow-arrow {
+    color: var(--secondary-text);
+}
+
+/* --- AI Info & Why Matters Sections --- */
+.info-grid-section {
+  padding: 4rem 2rem;
+  background-color: #fff;
+}
+.info-grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+.info-card {
+    background-color: #F8FAFC;
+    padding: 2rem;
+    border-radius: var(--border-radius);
+}
+.info-card h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+.info-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.info-card li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-text);
+}
+.info-card li .icon {
+    color: var(--safe-green);
+}

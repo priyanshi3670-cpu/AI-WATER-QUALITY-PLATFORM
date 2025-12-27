@@ -1,0 +1,47 @@
+/* styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@700&family=Roboto:wght@400&display=swap');
+
+:root {
+  /* Global Design System */
+  --primary-blue: #0F4C81;
+  --secondary-blue: #1E88E5;
+  --accent-aqua: #4FC3F7;
+  --bg-gradient-start: #E3F2FD;
+  --bg-gradient-end: #F1FAFF;
+  
+  /* Alert Colors (from previous prompt) */
+  --safe-green: #2E7D32;
+  --warning-yellow: #F9A825;
+  --critical-red: #C62828;
+
+  /* Text Colors */
+  --primary-text: #102A43;
+  --secondary-text: #627D98;
+  --white-text: #FFFFFF;
+
+  /* Typography */
+  --font-headings: 'Poppins', 'Inter', sans-serif;
+  --font-body: 'Inter', 'Roboto', sans-serif;
+
+  /* UI Style */
+  --border-radius: 12px;
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--primary-text);
+  background-color: var(--bg-gradient-end);
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headings);
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

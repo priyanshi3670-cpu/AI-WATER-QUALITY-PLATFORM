@@ -1,0 +1,76 @@
+.ai-insights-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.ai-card {
+  background-color: var(--light-water-blue);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.ai-card h2 {
+  font-family: var(--font-headings);
+  color: var(--primary-text);
+  margin-top: 0;
+  border-bottom: 2px solid var(--accent-cyan);
+  padding-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.ai-card h2 .icon {
+  margin-right: 0.75rem;
+  color: var(--accent-cyan);
+}
+
+.ai-card p {
+  line-height: 1.6;
+  color: var(--secondary-text);
+}
+
+.prediction-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.prediction-item {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.prediction-item .timeframe {
+  font-weight: bold;
+  font-family: var(--font-headings);
+  margin-bottom: 0.5rem;
+}
+
+.prediction-item .status {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.recommendations-list {
+  list-style: none;
+  padding: 0;
+}
+
+.recommendations-list li {
+  background-color: #fff;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.recommendations-list .icon {
+  margin-right: 1rem;
+  font-size: 1.5rem;
+}
