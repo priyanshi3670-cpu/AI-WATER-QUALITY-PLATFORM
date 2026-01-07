@@ -1,0 +1,44 @@
+.pageContainer {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff;
+  min-height: 100vh;
+}
+
+.mainContent {
+  /* This can hold specific layout styles for the main content area if needed */
+}
+
+.primaryContent {
+  /* Styles for the section containing active alerts */
+}
+
+.detailedAnalysisSection {
+  padding: 3rem 2rem;
+  background-color: white;
+  border-top: 1px solid #d0e8ff;
+  border-bottom: 1px solid #d0e8ff;
+}
+
+.analysisGrid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 3rem;
+}
+
+.timelineColumn {
+    /* styles for the left column (timeline) */
+}
+
+.assessmentColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+@media (max-width: 1100px) {
+    .analysisGrid {
+        grid-template-columns: 1fr;
+    }
+}

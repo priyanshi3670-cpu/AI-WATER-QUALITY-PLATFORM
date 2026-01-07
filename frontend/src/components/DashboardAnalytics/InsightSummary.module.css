@@ -1,0 +1,44 @@
+.summaryContainer {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+  }
+  
+  .title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0 0 1.5rem 0;
+    text-align: center;
+  }
+  
+  .insights {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  
+  .insightItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #34495e;
+    line-height: 1.6;
+  }
+  
+  .icon {
+    font-size: 1.5rem;
+    color: #3498db;
+    padding-top: 4px; /* Align icon with first line of text */
+  }
+  
+  .insightItem p {
+    margin: 0;
+  }
+  

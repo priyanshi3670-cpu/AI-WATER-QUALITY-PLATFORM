@@ -1,0 +1,15 @@
+.note {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #e9ecef;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.note p {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #6c757d;
+  line-height: 1.5;
+}

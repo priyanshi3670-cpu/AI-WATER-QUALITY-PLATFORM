@@ -1,0 +1,36 @@
+.ctaSection {
+  padding: 5rem 2rem;
+  background: linear-gradient(to right, #012a4a, #02457a);
+  text-align: center;
+  color: white;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ctaTitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.ctaButton {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  padding: 1rem 3rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 198, 255, 0.3);
+  border: 2px solid transparent;
+}
+
+.ctaButton:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 198, 255, 0.4);
+}

@@ -1,0 +1,28 @@
+.header {
+  text-align: center;
+  padding: 3rem 1rem 2rem 1rem;
+  background-color: white;
+  border-bottom: 1px solid #d0e8ff;
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #011d38;
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #0072ff;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.helperText {
+  font-size: 1rem;
+  color: #5a6e82;
+  max-width: 600px;
+  margin: 0 auto;
+}

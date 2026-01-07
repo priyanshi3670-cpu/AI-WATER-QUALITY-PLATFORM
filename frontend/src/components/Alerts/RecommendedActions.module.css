@@ -1,0 +1,50 @@
+.actionsSection {
+  padding: 3rem 2rem;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  border: 2px dashed #0072ff;
+  border-radius: 16px;
+  padding: 2rem;
+  background-color: #f1faff;
+}
+
+.title {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #011d38;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.actionsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.actionItem {
+  display: flex;
+  align-items: flex-start;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #334e68;
+}
+
+.actionIcon {
+  font-size: 1.8rem;
+  color: #0072ff;
+  margin-right: 1.5rem;
+  margin-top: 3px;
+}

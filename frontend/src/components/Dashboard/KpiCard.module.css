@@ -1,0 +1,51 @@
+.kpiCard {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+  }
+  
+  .kpiCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 82, 212, 0.1);
+  }
+  
+  .title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #4A5568; /* Gray-600 */
+    margin-bottom: 1rem;
+  }
+  
+  .valueContainer {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+  }
+  
+  .value {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #1A202C; /* Gray-800 */
+  }
+  
+  .unit {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #718096; /* Gray-500 */
+    margin-left: 0.5rem;
+  }
+  
+  .description {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    color: #A0AEC0; /* Gray-400 */
+    margin: 0;
+  }
+  

@@ -1,0 +1,16 @@
+.ctaSection {
+  padding: 3rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ctaText {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #334e68;
+}

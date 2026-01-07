@@ -1,0 +1,13 @@
+.dashboardContainer {
+  padding: 2rem;
+  background-color: #f4f7f9;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Add a 2-column grid for specific sections */
+.grid_col_2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}

@@ -1,0 +1,140 @@
+.overviewSection {
+  padding: 3rem 2rem;
+  background-color: #f0f8ff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.areaCard {
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 78, 152, 0.08);
+  padding: 1.5rem 2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 8px solid;
+  display: flex;
+  flex-direction: column;
+}
+
+.areaCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 78, 152, 0.12);
+}
+
+/* Status Colors */
+.safe { border-color: #28a745; }
+.moderate { border-color: #fd7e14; }
+.unsafe { border-color: #dc3545; }
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.locationIcon {
+  font-size: 1.8rem;
+  color: #0072ff;
+  margin-right: 0.75rem;
+}
+
+.areaName {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #011d38;
+}
+
+.statusSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.statusLabel {
+  font-weight: 500;
+  color: #5a6e82;
+}
+
+.statusBadge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 700;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.statusBadge.safe { background-color: #28a745; }
+.statusBadge.moderate { background-color: #fd7e14; }
+.statusBadge.unsafe { background-color: #dc3545; }
+
+.parameterGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.parameter {
+  background-color: #f1faff;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.paramLabel {
+  display: block;
+  font-size: 0.8rem;
+  color: #5a6e82;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.paramValue {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #011d38;
+}
+
+.cardFooter {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lastUpdated {
+  font-size: 0.85rem;
+  color: #5a6e82;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.detailsButton {
+  background: none;
+  border: none;
+  color: #0072ff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: color 0.3s ease;
+}
+
+.detailsButton:hover {
+  color: #0056b3;
+}

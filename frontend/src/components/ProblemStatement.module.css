@@ -1,0 +1,62 @@
+.problemSection {
+  padding: 4rem 2rem;
+  background-color: #f0f8ff; /* Lightest blue */
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0, 78, 152, 0.1);
+  border: 1px solid #d0e8ff;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.icon {
+  font-size: 2.8rem;
+  color: #ff4d4f;
+  margin-right: 1rem;
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #011d38;
+}
+
+.problemList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.problemList li {
+  display: flex;
+  align-items: flex-start;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #334e68;
+}
+
+.bulletIcon {
+  font-size: 1.5rem;
+  color: #0072ff;
+  margin-right: 1rem;
+  margin-top: 4px;
+}

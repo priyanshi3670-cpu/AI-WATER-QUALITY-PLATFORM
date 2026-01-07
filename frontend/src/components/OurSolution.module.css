@@ -1,0 +1,83 @@
+.solutionSection {
+  padding: 4rem 2rem;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: linear-gradient(to right, #e0f7fa, #f1faff);
+  border-radius: 16px;
+  padding: 3rem;
+  text-align: center;
+  border: 1px solid #cce7ff;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.icon {
+  font-size: 2.8rem;
+  color: #ffc107;
+  margin-right: 1rem;
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #011d38;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #334e68;
+  max-width: 800px;
+  margin: 0 auto 3rem auto;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.pillar {
+  padding: 2rem;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 15px rgba(0, 78, 152, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pillar:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 78, 152, 0.1);
+}
+
+.pillarIcon {
+  font-size: 3rem;
+  color: #0072ff;
+  margin-bottom: 1rem;
+}
+
+.pillarTitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #011d38;
+  margin-bottom: 0.5rem;
+}
+
+.pillar p {
+  color: #5a6e82;
+  line-height: 1.6;
+}

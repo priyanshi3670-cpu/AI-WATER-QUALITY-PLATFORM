@@ -1,0 +1,65 @@
+.header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(to right, #012a4a, #02457a);
+  color: white;
+  border-bottom: 4px solid #00c6ff;
+}
+
+.titleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.headerIcon {
+  font-size: 2.5rem;
+  color: #ff4d4f;
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #cce7ff;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.75rem;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.legendDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.normal { background-color: #28a745; }
+.warning { background-color: #fd7e14; }
+.critical { background-color: #dc3545; }

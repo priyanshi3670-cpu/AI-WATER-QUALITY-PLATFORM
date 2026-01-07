@@ -1,0 +1,9 @@
+.pageContainer {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff;
+  min-height: 100vh;
+}
+
+.mainContent {
+  /* This can hold specific layout styles for the main content area if needed */
+}

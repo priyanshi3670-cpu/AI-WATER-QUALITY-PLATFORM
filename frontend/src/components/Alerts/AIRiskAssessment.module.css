@@ -1,0 +1,88 @@
+.riskSection {
+  padding: 3rem 2rem;
+  background-color: #f0f8ff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 78, 152, 0.08);
+}
+
+.title {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #011d38;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.assessmentGrid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.indicatorTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #5a6e82;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.riskIndicator .indicatorValue {
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 1.5rem;
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.high { background-color: #dc3545; }
+.medium { background-color: #fd7e14; }
+.low { background-color: #28a745; }
+
+.riskExplanation p {
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: #334e68;
+}
+
+.confidenceBarWrapper {
+  width: 100%;
+  background-color: #e9ecef;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.confidenceBar {
+  background: linear-gradient(to right, #0072ff, #00c6ff);
+  color: white;
+  padding: 0.8rem;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+@media (max-width: 900px) {
+  .assessmentGrid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
